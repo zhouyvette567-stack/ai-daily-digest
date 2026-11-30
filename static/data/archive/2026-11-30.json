@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-30",
+  "datetime": "2026-11-30 13:17:21",
+  "total": 10,
+  "items": [
+    {
+      "title": "morluto/rea",
+      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "url": "https://github.com/morluto/rea",
+      "category": "技术动态",
+      "source": "GitHub",
+      "stars": 483635,
+      "id": 1,
+      "date": "2026-11-30",
+      "color": "#4A90D9"
+    },
+    {
+      "title": "openclaw/openclaw",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "url": "https://github.com/openclaw/openclaw",
+      "category": "技术动态",
+      "source": "GitHub",
+      "stars": 395451,
+      "id": 2,
+      "date": "2026-11-30",
+      "color": "#4A90D9"
+    },
+    {
+      "title": "Multimodal Scaling Laws for Task &amp; Data-Optimized Models of Visual Cortex",
+      "summary": "Task-optimized neural networks are the leading in-silico models of sensory cortex, yet the field lacks a unified understanding of which modeling choices drive improved brain alignment. Prior NeuroAI w",
+      "url": "http://arxiv.org/abs/2611.36740v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 3,
+      "date": "2026-11-30",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data",
+      "summary": "Recent post-training methods have explored ways to improve the audio understanding of large audio language models, but they typically rely on real audio corpora or external models such as audio synthe",
+      "url": "http://arxiv.org/abs/2611.36734v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 4,
+      "date": "2026-11-30",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
+      "summary": "Many fear that artificial intelligence chatbots could undermine democracy by persuading their users, but existing evidence comes largely from survey experiments in which participants are assigned to h",
+      "url": "http://arxiv.org/abs/2611.36730v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 5,
+      "date": "2026-11-30",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Ask HN: If you work at an enterprise, do you use Open Source LLM or GPT?",
+      "summary": "Hacker News 热点讨论，2 点赞",
+      "url": "https://news.ycombinator.com/item?id=38503835",
+      "category": "行业热点",
+      "source": "Hacker News",
+      "points": 2,
+      "id": 6,
+      "date": "2026-11-30",
+      "color": "#F59E0B"
+    },
+    {
+      "title": "Ask HN: Have LLM or generative AI made you more productive?",
+      "summary": "Hacker News 热点讨论，2 点赞",
+      "url": "https://news.ycombinator.com/item?id=41742430",
+      "category": "行业热点",
+      "source": "Hacker News",
+      "points": 2,
+      "id": 7,
+      "date": "2026-11-30",
+      "color": "#F59E0B"
+    },
+    {
+      "title": "affaan-m/ECC",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f",
+      "url": "https://github.com/affaan-m/ECC",
+      "category": "技术动态",
+      "source": "GitHub",
+      "stars": 313113,
+      "id": 8,
+      "date": "2026-11-30",
+      "color": "#4A90D9"
+    },
+    {
+      "title": "Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not",
+      "summary": "Mixture-of-Experts (MoE) models scale through sparse expert routing, but experts process tokens independently. A natural hypothesis is that expert communication (learned topologies, message passing, o",
+      "url": "http://arxiv.org/abs/2611.36726v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 9,
+      "date": "2026-11-30",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Remembering a Number Without Revealing It: Why Chat and Voice Assistants Cannot Host Bulls-and-Cows and a Commit-Score-Reveal Fix",
+      "summary": "Asked to \"come up with a five-digit number\" and score guesses in Bulls-and-Cows (Mastermind-style feedback such as +2 -1), conversational assistants fail at a task that is trivial for a person. In fiv",
+      "url": "http://arxiv.org/abs/2611.36717v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 10,
+      "date": "2026-11-30",
+      "color": "#8B5CF6"
+    }
+  ]
+}
