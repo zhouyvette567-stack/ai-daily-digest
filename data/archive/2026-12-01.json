@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-01",
+  "datetime": "2026-12-01 21:11:37",
+  "total": 9,
+  "items": [
+    {
+      "title": "obra/superpowers",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "category": "技术动态",
+      "source": "GitHub",
+      "stars": 331325,
+      "id": 1,
+      "date": "2026-12-01",
+      "color": "#4A90D9"
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "summary": "The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "技术动态",
+      "source": "GitHub",
+      "stars": 267429,
+      "id": 2,
+      "date": "2026-12-01",
+      "color": "#4A90D9"
+    },
+    {
+      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. ",
+      "url": "http://arxiv.org/abs/2611.41910v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 3,
+      "date": "2026-12-01",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. W",
+      "url": "http://arxiv.org/abs/2611.41908v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 4,
+      "date": "2026-12-01",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive.",
+      "url": "http://arxiv.org/abs/2611.41906v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 5,
+      "date": "2026-12-01",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Show HN: EasyFunctionCall – Converts OpenAPI specs to AI model func call params",
+      "summary": "Hacker News 热点讨论，1 点赞",
+      "url": "https://easyfunctioncall.com",
+      "category": "行业热点",
+      "source": "Hacker News",
+      "points": 1,
+      "id": 6,
+      "date": "2026-12-01",
+      "color": "#F59E0B"
+    },
+    {
+      "title": "Show HN: Revibing nanochat's inference model in C++ with ggml",
+      "summary": "Hacker News 热点讨论，5 点赞",
+      "url": "https://github.com/k-ye/nanochagg.ml",
+      "category": "行业热点",
+      "source": "Hacker News",
+      "points": 5,
+      "id": 7,
+      "date": "2026-12-01",
+      "color": "#F59E0B"
+    },
+    {
+      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more diffic",
+      "url": "http://arxiv.org/abs/2611.41901v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 8,
+      "date": "2026-12-01",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+      "summary": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that ",
+      "url": "http://arxiv.org/abs/2611.41894v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 9,
+      "date": "2026-12-01",
+      "color": "#8B5CF6"
+    }
+  ]
+}
