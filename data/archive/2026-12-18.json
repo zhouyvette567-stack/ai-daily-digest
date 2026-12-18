@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-18",
+  "datetime": "2026-12-18 11:18:34",
+  "total": 10,
+  "items": [
+    {
+      "title": "morluto/rea",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
+      "url": "https://github.com/morluto/rea",
+      "category": "技术动态",
+      "source": "GitHub",
+      "stars": 503046,
+      "id": 1,
+      "date": "2026-12-18",
+      "color": "#4A90D9"
+    },
+    {
+      "title": "affaan-m/ECC",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f",
+      "url": "https://github.com/affaan-m/ECC",
+      "category": "技术动态",
+      "source": "GitHub",
+      "stars": 324411,
+      "id": 2,
+      "date": "2026-12-18",
+      "color": "#4A90D9"
+    },
+    {
+      "title": "How Language Structure Shapes Cross-Lingual Model Merging",
+      "summary": "Weight-space model merging transfers reasoning from English into underrepresented languages without joint retraining, yet succeeds unevenly across languages and architectures. Across 30 languages span",
+      "url": "http://arxiv.org/abs/2612.27812v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 3,
+      "date": "2026-12-18",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Query-Aware Truncation and Evidence Recall for Long Inputs",
+      "summary": "When a long input exceeds a model's context window, an overflow policy must decide which text to remove. Long-context evaluations commonly cut out the middle of the prompt, keeping text by position al",
+      "url": "http://arxiv.org/abs/2612.27807v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 4,
+      "date": "2026-12-18",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
+      "summary": "Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops. In agentic cloud systems, services can accept well-formed but unauthorize",
+      "url": "http://arxiv.org/abs/2612.27806v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 5,
+      "date": "2026-12-18",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Ask HN: If you work at an enterprise, do you use Open Source LLM or GPT?",
+      "summary": "Hacker News 热点讨论，2 点赞",
+      "url": "https://news.ycombinator.com/item?id=38503835",
+      "category": "行业热点",
+      "source": "Hacker News",
+      "points": 2,
+      "id": 6,
+      "date": "2026-12-18",
+      "color": "#F59E0B"
+    },
+    {
+      "title": "Ask HN: Have LLM or generative AI made you more productive?",
+      "summary": "Hacker News 热点讨论，2 点赞",
+      "url": "https://news.ycombinator.com/item?id=41742430",
+      "category": "行业热点",
+      "source": "Hacker News",
+      "points": 2,
+      "id": 7,
+      "date": "2026-12-18",
+      "color": "#F59E0B"
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "category": "技术动态",
+      "source": "GitHub",
+      "stars": 215494,
+      "id": 8,
+      "date": "2026-12-18",
+      "color": "#4A90D9"
+    },
+    {
+      "title": "Large language models augment human estimates of emotion judgments of body movement but fail to replicate interpretive diversity",
+      "summary": "Using the most common emotion expression label to describe a body movement can obscure disagreement among observers. Can large language models capture this disagreement by modeling how often observers",
+      "url": "http://arxiv.org/abs/2612.27802v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 9,
+      "date": "2026-12-18",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "TerriFi: Territory Fields of the Earth",
+      "summary": "Location encoders map geographic coordinates to representations summarizing local semantic information. However, most use a single network to represent a huge, constantly changing Earth. Fitting this ",
+      "url": "http://arxiv.org/abs/2612.27792v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 10,
+      "date": "2026-12-18",
+      "color": "#8B5CF6"
+    }
+  ]
+}
