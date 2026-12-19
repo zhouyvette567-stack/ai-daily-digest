@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-19",
+  "datetime": "2026-12-19 11:12:45",
+  "total": 9,
+  "items": [
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "summary": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfa",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "category": "技术动态",
+      "source": "GitHub",
+      "stars": 241921,
+      "id": 1,
+      "date": "2026-12-19",
+      "color": "#4A90D9"
+    },
+    {
+      "title": "msitarzewski/agency-agents",
+      "summary": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to rea",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "category": "技术动态",
+      "source": "GitHub",
+      "stars": 176846,
+      "id": 2,
+      "date": "2026-12-19",
+      "color": "#4A90D9"
+    },
+    {
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of di",
+      "url": "http://arxiv.org/abs/2612.29450v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 3,
+      "date": "2026-12-19",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We s",
+      "url": "http://arxiv.org/abs/2612.29447v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 4,
+      "date": "2026-12-19",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error ",
+      "url": "http://arxiv.org/abs/2612.29444v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 5,
+      "date": "2026-12-19",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Show HN: EasyFunctionCall – Converts OpenAPI specs to AI model func call params",
+      "summary": "Hacker News 热点讨论，1 点赞",
+      "url": "https://easyfunctioncall.com",
+      "category": "行业热点",
+      "source": "Hacker News",
+      "points": 1,
+      "id": 6,
+      "date": "2026-12-19",
+      "color": "#F59E0B"
+    },
+    {
+      "title": "Show HN: Revibing nanochat's inference model in C++ with ggml",
+      "summary": "Hacker News 热点讨论，5 点赞",
+      "url": "https://github.com/k-ye/nanochagg.ml",
+      "category": "行业热点",
+      "source": "Hacker News",
+      "points": 5,
+      "id": 7,
+      "date": "2026-12-19",
+      "color": "#F59E0B"
+    },
+    {
+      "title": "Joint Discrete Diffusion",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra",
+      "url": "http://arxiv.org/abs/2612.29437v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 8,
+      "date": "2026-12-19",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two",
+      "url": "http://arxiv.org/abs/2612.29435v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 9,
+      "date": "2026-12-19",
+      "color": "#8B5CF6"
+    }
+  ]
+}
