@@ -1,112 +1,40 @@
 {
-  "date": "2026-12-22",
-  "datetime": "2026-12-22 12:55:37",
-  "total": 10,
+  "date": "2026-12-23",
+  "datetime": "2026-12-23 12:07:21",
+  "total": 3,
   "items": [
     {
-      "title": "openclaw/openclaw",
-      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "url": "https://github.com/openclaw/openclaw",
+      "title": "morluto/rea",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
+      "url": "https://github.com/morluto/rea",
       "category": "技术动态",
       "source": "GitHub",
-      "stars": 396585,
+      "stars": 508054,
       "id": 1,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "color": "#4A90D9"
     },
     {
-      "title": "obra/superpowers",
-      "summary": "An agentic skills framework & software development methodology that works.",
-      "url": "https://github.com/obra/superpowers",
-      "category": "技术动态",
-      "source": "GitHub",
-      "stars": 341946,
+      "title": "Show HN: EasyFunctionCall – Converts OpenAPI specs to AI model func call params",
+      "summary": "Hacker News 热点讨论，1 点赞",
+      "url": "https://easyfunctioncall.com",
+      "category": "行业热点",
+      "source": "Hacker News",
+      "points": 1,
       "id": 2,
-      "date": "2026-12-22",
-      "color": "#4A90D9"
+      "date": "2026-12-23",
+      "color": "#F59E0B"
     },
     {
-      "title": "A Graded Delegation Architecture for Agentic Commerce",
-      "summary": "Consumer agentic commerce places an autonomous agent between a person and an irreversible payment. Deployments that differ widely in financial exposure are described with one word, although the differ",
-      "url": "http://arxiv.org/abs/2612.31368v1",
-      "category": "AI论文",
-      "source": "arXiv",
+      "title": "Show HN: Revibing nanochat's inference model in C++ with ggml",
+      "summary": "Hacker News 热点讨论，5 点赞",
+      "url": "https://github.com/k-ye/nanochagg.ml",
+      "category": "行业热点",
+      "source": "Hacker News",
+      "points": 5,
       "id": 3,
-      "date": "2026-12-22",
-      "color": "#8B5CF6"
-    },
-    {
-      "title": "Stochastic Constraint Sampling for Energy-Based Constraint Satisfaction Problems: A Two-Stage Analysis",
-      "summary": "Constraint Satisfaction Problems (CSPs) can be formulated as discrete Energy-Based Models whose energy equals the number of violated constraints. Under this view, Markov Chain Monte Carlo methods such",
-      "url": "http://arxiv.org/abs/2612.33108v1",
-      "category": "AI论文",
-      "source": "arXiv",
-      "id": 4,
-      "date": "2026-12-22",
-      "color": "#8B5CF6"
-    },
-    {
-      "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
-      "summary": "Text-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of image morphing remains a significant challenge. Here, we introduce DNPMorph, a d",
-      "url": "http://arxiv.org/abs/2612.33102v1",
-      "category": "AI论文",
-      "source": "arXiv",
-      "id": 5,
-      "date": "2026-12-22",
-      "color": "#8B5CF6"
-    },
-    {
-      "title": "Ask HN: If you work at an enterprise, do you use Open Source LLM or GPT?",
-      "summary": "Hacker News 热点讨论，2 点赞",
-      "url": "https://news.ycombinator.com/item?id=38503835",
-      "category": "行业热点",
-      "source": "Hacker News",
-      "points": 2,
-      "id": 6,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "color": "#F59E0B"
-    },
-    {
-      "title": "Ask HN: Have LLM or generative AI made you more productive?",
-      "summary": "Hacker News 热点讨论，2 点赞",
-      "url": "https://news.ycombinator.com/item?id=41742430",
-      "category": "行业热点",
-      "source": "Hacker News",
-      "points": 2,
-      "id": 7,
-      "date": "2026-12-22",
-      "color": "#F59E0B"
-    },
-    {
-      "title": "affaan-m/ECC",
-      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f",
-      "url": "https://github.com/affaan-m/ECC",
-      "category": "技术动态",
-      "source": "GitHub",
-      "stars": 326403,
-      "id": 8,
-      "date": "2026-12-22",
-      "color": "#4A90D9"
-    },
-    {
-      "title": "Frontier vision-language models match specialised models on chest X-rays and locate findings better",
-      "summary": "Frontier vision-language models (VLMs), such as GPT, Claude, and Gemini, now succeed in many fields, from mathematics and coding to science. They also process photographs, documents, and charts, reaso",
-      "url": "http://arxiv.org/abs/2612.33094v1",
-      "category": "AI论文",
-      "source": "arXiv",
-      "id": 9,
-      "date": "2026-12-22",
-      "color": "#8B5CF6"
-    },
-    {
-      "title": "Before, After, and Four Years On: How ChatGPT Changed Global and Sri Lankan IT Careers (2022-2026)",
-      "summary": "Four years after ChatGPT launched in November 2022, debate over IT careers still swings between mass job-loss warnings and claims of effortless speedups. This review synthesizes 51 academic, administr",
-      "url": "http://arxiv.org/abs/2612.33093v1",
-      "category": "AI论文",
-      "source": "arXiv",
-      "id": 10,
-      "date": "2026-12-22",
-      "color": "#8B5CF6"
     }
   ]
 }
