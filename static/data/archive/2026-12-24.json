@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-24",
+  "datetime": "2026-12-24 12:13:43",
+  "total": 10,
+  "items": [
+    {
+      "title": "NousResearch/hermes-agent",
+      "summary": "The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "技术动态",
+      "source": "GitHub",
+      "stars": 275798,
+      "id": 1,
+      "date": "2026-12-24",
+      "color": "#4A90D9"
+    },
+    {
+      "title": "multica-ai/andrej-karpathy-skills",
+      "summary": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfa",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "category": "技术动态",
+      "source": "GitHub",
+      "stars": 242905,
+      "id": 2,
+      "date": "2026-12-24",
+      "color": "#4A90D9"
+    },
+    {
+      "title": "When Should Gene Semantics Correct Graph-Based Perturbation Predictions?",
+      "summary": "Single-cell perturbation assays measure gene-expression responses to genetic interventions, but their condition space precludes exhaustive measurement. Prediction can therefore prioritize unmeasured c",
+      "url": "http://arxiv.org/abs/2612.38866v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 3,
+      "date": "2026-12-24",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series",
+      "summary": "Forecast errors often vary with time of day, so a learned state can improve prediction intervals simply by encoding the daily cycle. This study tests whether grouping forecasts by learned state yields",
+      "url": "http://arxiv.org/abs/2612.38862v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 4,
+      "date": "2026-12-24",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+      "summary": "Language-model systems for chemical synthesis planning typically wrap base models inside specialized chemistry harnesses built around search trees, reaction-template libraries, route retrieval databas",
+      "url": "http://arxiv.org/abs/2612.38860v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 5,
+      "date": "2026-12-24",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Ask HN: If you work at an enterprise, do you use Open Source LLM or GPT?",
+      "summary": "Hacker News 热点讨论，2 点赞",
+      "url": "https://news.ycombinator.com/item?id=38503835",
+      "category": "行业热点",
+      "source": "Hacker News",
+      "points": 2,
+      "id": 6,
+      "date": "2026-12-24",
+      "color": "#F59E0B"
+    },
+    {
+      "title": "Ask HN: Have LLM or generative AI made you more productive?",
+      "summary": "Hacker News 热点讨论，2 点赞",
+      "url": "https://news.ycombinator.com/item?id=41742430",
+      "category": "行业热点",
+      "source": "Hacker News",
+      "points": 2,
+      "id": 7,
+      "date": "2026-12-24",
+      "color": "#F59E0B"
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "category": "技术动态",
+      "source": "GitHub",
+      "stars": 218937,
+      "id": 8,
+      "date": "2026-12-24",
+      "color": "#4A90D9"
+    },
+    {
+      "title": "SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
+      "summary": "Activation sparsity speeds up language decoding only when zero inputs are omitted from arithmetic and memory traffic while preserving model quality. SymbolicLight V1 (arXiv:2605.21333) trained at high",
+      "url": "http://arxiv.org/abs/2612.38845v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 9,
+      "date": "2026-12-24",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "The Style-Authorship Trade-off: Stopping Contrastive Content-Robust Authorship learning before style degrades",
+      "summary": "While contrastive authorship learning teaches effective style representations, there is a misalignment between style and authorship. Prior work frequently points out that models wrongly correlate auth",
+      "url": "http://arxiv.org/abs/2612.38836v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 10,
+      "date": "2026-12-24",
+      "color": "#8B5CF6"
+    }
+  ]
+}
