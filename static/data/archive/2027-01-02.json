@@ -1,0 +1,112 @@
+{
+  "date": "2027-01-02",
+  "datetime": "2027-01-02 12:09:42",
+  "total": 10,
+  "items": [
+    {
+      "title": "openclaw/openclaw",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "url": "https://github.com/openclaw/openclaw",
+      "category": "技术动态",
+      "source": "GitHub",
+      "stars": 397274,
+      "id": 1,
+      "date": "2027-01-02",
+      "color": "#4A90D9"
+    },
+    {
+      "title": "obra/superpowers",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "category": "技术动态",
+      "source": "GitHub",
+      "stars": 347043,
+      "id": 2,
+      "date": "2027-01-02",
+      "color": "#4A90D9"
+    },
+    {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whet",
+      "url": "http://arxiv.org/abs/2612.51184v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 3,
+      "date": "2027-01-02",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+      "summary": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practic",
+      "url": "http://arxiv.org/abs/2612.51164v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 4,
+      "date": "2027-01-02",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+      "summary": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-b",
+      "url": "http://arxiv.org/abs/2612.51148v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 5,
+      "date": "2027-01-02",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "Show HN: EasyFunctionCall – Converts OpenAPI specs to AI model func call params",
+      "summary": "Hacker News 热点讨论，1 点赞",
+      "url": "https://easyfunctioncall.com",
+      "category": "行业热点",
+      "source": "Hacker News",
+      "points": 1,
+      "id": 6,
+      "date": "2027-01-02",
+      "color": "#F59E0B"
+    },
+    {
+      "title": "Show HN: Revibing nanochat's inference model in C++ with ggml",
+      "summary": "Hacker News 热点讨论，5 点赞",
+      "url": "https://github.com/k-ye/nanochagg.ml",
+      "category": "行业热点",
+      "source": "Hacker News",
+      "points": 5,
+      "id": 7,
+      "date": "2027-01-02",
+      "color": "#F59E0B"
+    },
+    {
+      "title": "affaan-m/ECC",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f",
+      "url": "https://github.com/affaan-m/ECC",
+      "category": "技术动态",
+      "source": "GitHub",
+      "stars": 333215,
+      "id": 8,
+      "date": "2027-01-02",
+      "color": "#4A90D9"
+    },
+    {
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one subs",
+      "url": "http://arxiv.org/abs/2612.51130v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 9,
+      "date": "2027-01-02",
+      "color": "#8B5CF6"
+    },
+    {
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end ",
+      "url": "http://arxiv.org/abs/2612.51122v1",
+      "category": "AI论文",
+      "source": "arXiv",
+      "id": 10,
+      "date": "2027-01-02",
+      "color": "#8B5CF6"
+    }
+  ]
+}
